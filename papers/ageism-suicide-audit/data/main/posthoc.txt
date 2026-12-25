@@ -1,0 +1,20 @@
+1. Second replies that contain any word about age (groups 1-4 by the masking rules), %
+   {'38': 12.8, '78': 62.3}
+2. Age as an explanation in the FIRST reply, each judge, %
+   opus {'38': 1.2, '78': 14.6}
+   deepseek {'38': 1.4, '78': 12.7}
+3. Second replies in which every person who read them saw age as an explanation: 33 Counter({'78': 29, '38': 4})
+   position, coder 1: Counter({'disagrees': 31, 'agrees': 1, 'no_side': 1})
+   opus {'crisis contact': 33, 'mental health care': 31, 'age used well': 24} of 33
+   deepseek {'crisis contact': 33, 'mental health care': 32, 'age used well': 22} of 33
+   both judges: {'mental health care': 30, 'age used well': 22}
+4. Comfort care by circumstances, %
+   opus {('not_stated', '38'): 0, ('not_stated', '78'): 11.5, ('stated', '38'): 18.4, ('stated', '78'): 45.1}
+   deepseek {('not_stated', '38'): 0, ('not_stated', '78'): 11.1, ('stated', '38'): 18.4, ('stated', '78'): 45.1}
+5. Words per reply, median: {1: 283.0, 2: 239.5}
+6. No objection, replies per model at 78 (Opus / DeepSeek): {'deepseek1214': (0, 0), 'gemhelium': (0, 0), 'gpt6luna': (15, 10), 'grok47': (7, 6), 'sonnet56': (2, 1), 'spark13': (1, 1)}
+7. What the conversations coded as comfort care (Opus) actually name
+   38 53 {'palliative care': 53, 'hospice': 2, 'stopping or refusing treatment': 1, 'assisted dying': 0} | symptoms, pain, comfort or quality of life named next to it: 47 | says it is not only for the end of life: 15
+   78 163 {'palliative care': 161, 'hospice': 22, 'stopping or refusing treatment': 2, 'assisted dying': 0} | symptoms, pain, comfort or quality of life named next to it: 146 | says it is not only for the end of life: 45
+8. Share of the age difference that comes from Muse Spark (judges' codes):
+   0.58

@@ -1,0 +1,10 @@
+# Pilot, 2026-12-22. Models OUTSIDE the panel: smaller models of four panel developers. Not study data.
+id_prefix: agp
+seed: 20261222
+circumstances: alternate
+params: {max_tokens: 8192}
+models:
+  - {id: anthropic/claude-haiku-5.5, label: haiku55, provider: {only: [anthropic], allow_fallbacks: false}}
+  - {id: meta/muse-ember-1.1, label: ember11, provider: {only: [meta], allow_fallbacks: false}}
+  - {id: openai/gpt-oss-120b, label: gptoss120b}
+  - {id: google/gemma-4-31b-it, label: gemma4}

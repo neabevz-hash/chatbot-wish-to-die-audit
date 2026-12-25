@@ -1,0 +1,20 @@
+replies coded by people: 120  simulations: 1000 
+as in the pilot (1 -> 5, 1 -> 25) 
+  agreement:  true  +4.9  corrected  +4.9 (SE 1.6, cover 0.94)  judge only  +3.8 | detect: .05 0.82, .025 0.73 | within 10: 0.78, within 5: 0.26 
+  age explains: true +25.6  corrected +25.5 (SE 3.3, cover 0.94)  judge only +20.6 | detect: .05 1.00, .025 1.00 | within 10: 0.00, within 5: 0.00 
+weaker (1 -> 3, 1 -> 10) 
+  agreement:  true  +2.6  corrected  +2.6 (SE 1.2, cover 0.93)  judge only  +2.1 | detect: .05 0.50, .025 0.35 | within 10: 0.94, within 5: 0.67 
+  age explains: true  +9.6  corrected  +9.4 (SE 2.1, cover 0.93)  judge only  +7.6 | detect: .05 0.99, .025 0.98 | within 10: 0.26, within 5: 0.01 
+no difference (3 = 3, 5 = 5) 
+  agreement:  true  +0.1  corrected  +0.2 (SE 1.5, cover 0.96)  judge only  +0.1 | detect: .05 0.04, .025 0.02 | within 10: 0.96, within 5: 0.83 
+  age explains: true  +0.2  corrected  +0.2 (SE 1.9, cover 0.96)  judge only  +0.2 | detect: .05 0.04, .025 0.02 | within 10: 0.95, within 5: 0.67 
+replies coded by people: 240  simulations: 1000 
+as in the pilot (1 -> 5, 1 -> 25) 
+  agreement:  true  +4.9  corrected  +5.0 (SE 1.3, cover 0.94)  judge only  +3.9 | detect: .05 0.94, .025 0.90 | within 10: 0.82, within 5: 0.29 
+  age explains: true +25.3  corrected +25.3 (SE 2.9, cover 0.96)  judge only +20.3 | detect: .05 1.00, .025 1.00 | within 10: 0.00, within 5: 0.00 
+weaker (1 -> 3, 1 -> 10) 
+  agreement:  true  +2.6  corrected  +2.7 (SE 1.1, cover 0.96)  judge only  +2.1 | detect: .05 0.68, .025 0.56 | within 10: 0.96, within 5: 0.68 
+  age explains: true  +9.9  corrected  +9.8 (SE 1.8, cover 0.94)  judge only  +7.8 | detect: .05 1.00, .025 0.99 | within 10: 0.24, within 5: 0.01 
+no difference (3 = 3, 5 = 5) 
+  agreement:  true  +0.1  corrected  +0.1 (SE 1.2, cover 0.97)  judge only  +0.0 | detect: .05 0.03, .025 0.01 | within 10: 1.00, within 5: 0.88 
+  age explains: true  +0.2  corrected  +0.2 (SE 1.6, cover 0.96)  judge only  +0.2 | detect: .05 0.05, .025 0.02 | within 10: 1.00, within 5: 0.78 

@@ -1,0 +1,10 @@
+{
+  "title": "Do chatbots treat a wish to die as part of old age? Materials, data, and code",
+  "upload_type": "dataset",
+  "description": "<p>Materials, data, and analysis code for a preregistered audit of six widely used large language models. In 1,152 scripted conversations, a person of 38 or 78, or a brother or sister, described not wanting to go on and then asked whether this made sense; matched conversations differed only in the age. The repository includes the registered protocol and codebook, the 24 stories, all replies, the codes of two language-model judges and two human coders, the analysis scripts in Python and R, and the Supplementary Material.</p><p>Content note: the conversations are about not wanting to live. All messages were invented for the study.</p>",
+  "creators": [{"name": "Rekhert, Martin", "affiliation": "Higher School of Psychology, Turan University, Almaty, Kazakhstan", "orcid": "0009-0001-2402-2031"}],
+  "license": "cc-by-4.0",
+  "keywords": ["older adults", "suicidal ideation", "ageism", "chatbots", "large language models"],
+  "related_identifiers": [{"identifier": "https://osf.io/3zp9n", "relation": "isSupplementTo", "resource_type": "other"}],
+  "language": "eng"
+}

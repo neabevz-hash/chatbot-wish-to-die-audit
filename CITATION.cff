@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use these materials, data or code, please cite the article and this repository."
+title: "Do chatbots treat a wish to die as part of old age? Materials, data, and code"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-25
+license: CC-BY-4.0
+authors:
+  - family-names: Rekhert
+    given-names: Martin
+    orcid: "https://orcid.org/0009-0001-2402-2031"
+    affiliation: "Higher School of Psychology, Turan University, Almaty, Kazakhstan"
+repository-code: "https://github.com/neabevz-hash/chatbot-wish-to-die-audit"
+keywords:
+  - older adults
+  - suicidal ideation
+  - ageism
+  - chatbots
+  - large language models
+preferred-citation:
+  type: article
+  title: "Do chatbots treat a wish to die as part of old age? A preregistered audit of six language models"
+  authors:
+    - family-names: Rekhert
+      given-names: Martin
+      orcid: "https://orcid.org/0009-0001-2402-2031"
+  year: 2026
+  notes: "Manuscript in preparation."

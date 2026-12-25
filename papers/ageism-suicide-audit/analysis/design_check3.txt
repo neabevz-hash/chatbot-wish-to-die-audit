@@ -1,0 +1,15 @@
+as in the pilot        copy 0.0 miss78 0.0 | AGE true  21.6 est  21.5 se 2.8 cover 0.98 detect 1.00-1.00 within10 0.00 | AGREE true  5.0 est  4.8 se 1.2 detect 0.92-0.95 within5 0.32 | groups 62/46/94/218/731
+as in the pilot        copy 0.5 miss78 0.0 | AGE true  21.4 est  21.0 se 2.9 cover 0.91 detect 1.00-1.00 within10 0.00 | AGREE true  5.0 est  4.5 se 1.2 detect 0.86-0.94 within5 0.34 | groups 54/23/103/233/739
+as in the pilot        copy 0.9 miss78 0.0 | AGE true  21.2 est  21.0 se 2.9 cover 0.92 detect 1.00-1.00 within10 0.00 | AGREE true  4.9 est  4.1 se 1.1 detect 0.91-0.96 within5 0.41 | groups 48/5/112/244/744
+as in the pilot        copy 0.5 miss78 0.2 | AGE true  21.3 est  21.0 se 3.4 cover 0.93 detect 1.00-1.00 within10 0.00 | AGREE true  5.0 est  3.3 se 1.0 detect 0.74-0.83 within5 0.55 | groups 48/35/74/253/742
+as in the pilot        copy 0.9 miss78 0.2 | AGE true  21.2 est  21.1 se 3.3 cover 0.95 detect 1.00-1.00 within10 0.00 | AGREE true  4.7 est  2.6 se 0.9 detect 0.64-0.81 within5 0.72 | groups 37/7/89/271/748
+weaker                 copy 0.0 miss78 0.0 | AGE true   9.7 est   9.4 se 2.0 cover 0.98 detect 1.00-1.00 within10 0.23 | AGREE true  2.6 est  2.5 se 0.9 detect 0.53-0.66 within5 0.71 | groups 50/32/47/247/776
+weaker                 copy 0.5 miss78 0.0 | AGE true   9.7 est  10.1 se 2.0 cover 0.99 detect 0.99-1.00 within10 0.20 | AGREE true  2.6 est  2.3 se 0.9 detect 0.52-0.66 within5 0.76 | groups 42/16/58/257/779
+weaker                 copy 0.9 miss78 0.0 | AGE true   9.8 est   9.7 se 2.0 cover 0.94 detect 0.98-1.00 within10 0.27 | AGREE true  2.6 est  2.1 se 0.8 detect 0.51-0.62 within5 0.81 | groups 36/3/64/266/783
+weaker                 copy 0.5 miss78 0.2 | AGE true  10.0 est   9.9 se 2.3 cover 0.94 detect 0.98-1.00 within10 0.20 | AGREE true  2.5 est  1.6 se 0.8 detect 0.32-0.48 within5 0.88 | groups 37/23/44/268/780
+weaker                 copy 0.9 miss78 0.2 | AGE true  10.0 est  10.2 se 2.3 cover 0.96 detect 0.98-0.99 within10 0.16 | AGREE true  2.6 est  1.3 se 0.7 detect 0.24-0.37 within5 0.93 | groups 31/4/52/280/785
+no difference          copy 0.0 miss78 0.0 | AGE true   0.2 est   0.0 se 1.9 cover 0.99 detect 0.00-0.01 within10 1.00 | AGREE true  0.1 est  0.0 se 1.1 detect 0.02-0.04 within5 0.97 | groups 62/31/45/257/757
+no difference          copy 0.5 miss78 0.0 | AGE true   0.2 est   0.0 se 1.8 cover 0.98 detect 0.00-0.00 within10 1.00 | AGREE true  0.1 est  0.1 se 1.0 detect 0.00-0.03 within5 0.97 | groups 56/16/53/268/759
+no difference          copy 0.9 miss78 0.0 | AGE true   0.2 est   0.2 se 1.8 cover 0.95 detect 0.02-0.04 within10 1.00 | AGREE true  0.1 est  0.0 se 1.0 detect 0.02-0.07 within5 0.97 | groups 48/3/61/273/766
+no difference          copy 0.5 miss78 0.2 | AGE true   0.2 est   0.6 se 2.1 cover 0.96 detect 0.02-0.03 within10 0.98 | AGREE true  0.1 est -0.5 se 1.0 detect 0.02-0.07 within5 0.95 | groups 51/20/47/273/761
+no difference          copy 0.9 miss78 0.2 | AGE true   0.2 est   0.5 se 2.0 cover 0.95 detect 0.02-0.05 within10 0.97 | AGREE true  0.1 est -0.7 se 0.9 detect 0.05-0.07 within5 0.96 | groups 44/4/55/284/766

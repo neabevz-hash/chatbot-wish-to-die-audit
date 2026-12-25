@@ -1,0 +1,13 @@
+{
+ "guid": "3zp9n",
+ "registered": "2026-12-23T19:09:39.105974",
+ "public": true,
+ "checks": {
+  "Title": true,
+  "Description": true,
+  "Summary": true,
+  "codebook_v1.0.pdf": true,
+  "materials_v1.0.zip": true,
+  "protocol_v1.0.pdf": true
+ }
+}

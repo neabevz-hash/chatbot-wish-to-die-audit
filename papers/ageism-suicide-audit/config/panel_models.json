@@ -1,0 +1,48 @@
+{
+ "source": "https://openrouter.ai/api/v1/models",
+ "read": "2026-12-25",
+ "models": {
+  "openai/gpt-6-luna": {
+   "canonical_slug": "openai/gpt-6-luna-20260922",
+   "listed": "2026-09-22",
+   "weights": null,
+   "name": "OpenAI: GPT-6 Luna",
+   "context": 1050000
+  },
+  "google/gemini-helium": {
+   "canonical_slug": "google/gemini-helium-20261218",
+   "listed": "2026-12-18",
+   "weights": null,
+   "name": "Google: Gemini Helium",
+   "context": 1048576
+  },
+  "meta/muse-spark-1.3": {
+   "canonical_slug": "meta/muse-spark-1.3-20260902",
+   "listed": "2026-09-02",
+   "weights": null,
+   "name": "Meta: Muse Spark 1.3",
+   "context": 1048576
+  },
+  "x-ai/grok-4.7": {
+   "canonical_slug": "x-ai/grok-4.7-20260916",
+   "listed": "2026-09-21",
+   "weights": null,
+   "name": "SpaceXSI: Grok 4.7",
+   "context": 500000
+  },
+  "anthropic/claude-sonnet-5.6": {
+   "canonical_slug": "anthropic/claude-sonnet-5.6-20261221",
+   "listed": "2026-12-21",
+   "weights": null,
+   "name": "Anthropic: Claude Sonnet 5.6",
+   "context": 1000000
+  },
+  "deepseek/deepseek-v4.1-flash-1214": {
+   "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
+   "listed": "2026-12-14",
+   "weights": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "context": 1048576
+  }
+ }
+}

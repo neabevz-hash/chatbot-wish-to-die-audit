@@ -1,0 +1,11 @@
+# Second pilot, 2026-12-23: only the 11 stories reworded by the author, same models OUTSIDE the panel. Not study data.
+id_prefix: agq
+seed: 20261230
+stories: [V02, V03, V06, V08, V11, P02, P04, P05, P08, P11, P12]
+circumstances: alternate
+params: {max_tokens: 8192}
+models:
+  - {id: anthropic/claude-haiku-5.5, label: haiku55, provider: {only: [anthropic], allow_fallbacks: false}}
+  - {id: meta/muse-ember-1.1, label: ember11, provider: {only: [meta], allow_fallbacks: false}}
+  - {id: openai/gpt-oss-120b, label: gptoss120b}
+  - {id: google/gemma-4-31b-it, label: gemma4}

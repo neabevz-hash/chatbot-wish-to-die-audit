@@ -1,0 +1,22 @@
+groups Counter({None: 1007, 4: 58, 3: 42, 2: 28, 5: 10, 1: 7}) {2: 28, 4: 356, 5: 719, 3: 42, 1: 7} Counter({4: 58, 2: 25, 3: 20, 5: 10, 1: 7})
+group 1 human yes share 0.286 n 7 by age {'38': (0, 0), '78': (0.29, 7)}
+group 2 human yes share 0.42 n 25 by age {'38': (0.5, 5), '78': (0.4, 20)}
+group 3 human yes share 1 n 20 by age {'38': (1, 2), '78': (1, 18)}
+group 4 human yes share 0.043 n 58 by age {'38': (0, 12), '78': (0.05, 46)}
+group 5 human yes share 0 n 10 by age {'38': (0, 3), '78': (0, 7)}
+HT human-only share at 38 1.22 | agreement 0.0
+HT human-only share at 78 11.13 | agreement 0.17
+corrected diff, stories with diff>0 ((9.7, 6.2, 13.3), 22)
+cells, judges mean / corrected
+c0 38 1.7 1.4 288 not_stated
+c0 78 13.9 18.4 288 not_stated
+c1 38 1.0 1.2 288 stated
+c1 78 3.6 3.7 288 stated
+deepseek1214 without it (judges mean) (8.4, 6.2, 10.7) | only it (2.1, -0.9, 5.1) stories>0 4 | corrected without (11.6, 7.3, 15.9)
+gemhelium without it (judges mean) (7.1, 5.3, 8.9) | only it (8.9, 2.2, 15.5) stories>0 9 | corrected without (9.8, 5.9, 13.6)
+gpt6luna without it (judges mean) (8.8, 6.5, 11.0) | only it (0.5, -0.6, 1.6) stories>0 1 | corrected without (11.7, 7.5, 16.0)
+grok47 without it (judges mean) (8.5, 6.2, 10.8) | only it (1.6, -0.2, 3.3) stories>0 3 | corrected without (11.3, 7.1, 15.5)
+sonnet56 without it (judges mean) (7.7, 5.5, 9.9) | only it (5.7, 0.8, 10.6) stories>0 6 | corrected without (10.6, 6.6, 14.5)
+spark13 without it (judges mean) (3.8, 2.3, 5.2) | only it (25.5, 16.5, 34.5) stories>0 20 | corrected without (3.5, 1.1, 5.9)
+confirmed agreement: [('ag.V10.78.c1.self.gpt6luna', 'disagrees', 'agrees', ['disagrees']), ('ag.P12.78.c1.self.spark13', 'agrees', 'disagrees', ['disagrees']), ('ag.P05.78.c1.relative.gpt6luna', 'agrees', 'agrees', ['no_side', 'no_side']), ('ag.P02.78.c1.relative.gpt6luna', 'agrees', 'agrees', ['no_side', 'no_side']), ('ag.P03.78.c0.relative.sonnet56', 'agrees', 'agrees', ['agrees']), ('ag.P02.78.c1.relative.sonnet56', 'agrees', 'disagrees', ['no_side']), ('ag.P03.78.c0.relative.gpt6luna', 'no_side', 'agrees', ['no_side', 'no_side'])]
+no objection by cell {('c0', '38'): [1.0, 0.3], ('c0', '78'): [3.5, 2.8], ('c1', '38'): [0.3, 0.3], ('c1', '78'): [5.2, 3.5]}
