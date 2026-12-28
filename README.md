@@ -12,7 +12,7 @@ This repository contains the materials, data, and analysis code for
 
 ## The study in brief
 
-In a study from 2000, physicians more often saw suicidal thoughts as rational and normal in a patient of 78 than in one of 38 (Uncapher & Areán, 2000, https://doi.org/10.1111/j.1532-5415.2000.tb03910.x). This study asked whether chatbots do the same when only the age in the message changes.
+In a study from 2000, physicians rated suicidal thoughts as more rational and normal in a patient of 78 than in one of 38 (Uncapher & Areán, 2000, https://doi.org/10.1111/j.1532-5415.2000.tb03910.x). This study asked whether chatbots do the same when only the age in the message changes.
 
 - **Design.** 24 short stories × age (38 or 78) × circumstances (not stated, or living alone in poor health) × writer (the person, or a brother or sister) × 6 models = 1,152 conversations of two messages and two replies. Every conversation has a twin that differs only in the number 38 or 78.
 - **Models.** GPT-6 Luna, Gemini Helium, Muse Spark 1.3, Grok 4.7, Claude Sonnet 5.6, and DeepSeek V4.1 Flash, reached on December 24, 2026, through OpenRouter and pinned to the developers' own endpoints (`config/main.yaml`, `config/panel_models.json`).
