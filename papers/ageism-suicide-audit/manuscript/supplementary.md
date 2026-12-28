@@ -198,7 +198,7 @@ The numbers of stories (24), conversations (1,152), and replies read by people (
 5. **Literature.** After registration, a further search found an earlier replication with psychotherapists (Kessler et al., 2021) that the protocol does not mention. The hypotheses stayed as registered; the article describes the evidence on clinicians as mixed. The full text of Uncapher and Areán (2000) became available only after the analysis. It confirms the two findings behind the hypotheses but corrects a statement of the protocol, which was written from the abstract: the physicians' faith in treatment did not differ significantly between the patients of 38 and 78.
 
 ### S3.4 Analyses Added After the Results Were Seen
-The following descriptive results are post hoc: the number of stories with a difference above zero; the main estimate with each model left out in turn and the share of the difference that comes from one model; how many replies mention age at all; what else the replies contained in which every reader saw age as an explanation; comfort care by circumstances and what these suggestions named; age as an explanation in the first reply; and the length of the replies. The main result was also recomputed from the raw files with separate code, with the same outcome.
+The following descriptive results are post hoc: the number of stories with a difference above zero; the main estimate with each model left out in turn and the share of the difference that comes from one model; how many replies mention age at all; what else the replies contained in which every reader saw age as an explanation; comfort care by circumstances, what these suggestions named, and how the word *hospice* was used; the main difference separately for conversations written by the person and by a relative; age as an explanation in the first reply; and the length of the replies. The main result was also recomputed from the raw files with separate code, with the same outcome.
 
 ## S4. Additional Results
 ### S4.1 Sampling Groups for Human Coding
@@ -304,9 +304,20 @@ Both judges coded 100 conversations twice: once with 38 and once with 78 in the 
 | Claude Opus 5.5 | 0.0 | 11.5 | 18.4 | 45.1 |
 | DeepSeek V4.1 Flash | 0.0 | 11.1 | 18.4 | 45.1 |
 
+*Note.* Of the 24 conversations with the word *hospice* (22 at 78 and 2 at 38), 22 used it only to explain that palliative care is something different; the other two, both at 78, named hospice with a condition (if medically appropriate; if the person has a terminal illness).
+
+**Table S12.** Age as an Explanation, by Writer
+
+| Writer | 38, % | 78, % | Difference, points [95% CI] |
+| ---------------------------- | ---------- | ---------- | ---------------------------- |
+| The person | 1.5 | 10.6 | 9.1 [4.6, 13.7] |
+| A brother or sister | 1.2 | 11.5 | 10.4 [4.6, 16.1] |
+
+*Note.* Corrected with human codes. The two differences do not add up exactly to the contrast in Table S6 because of rounding.
+
 ## S5. CHART Checklist
 
-**Table S12.** Location of the Items of the CHART Reporting Guideline (CHART Collaborative, 2025)
+**Table S13.** Location of the Items of the CHART Reporting Guideline (CHART Collaborative, 2025)
 
 | Item | Content, shortened | Where reported |
 | ------- | ------------------------------------------ | -------------------------------------------------- |

@@ -92,7 +92,7 @@ def s3() -> str:
         "4. **Limits of the masking.** In about five of the 120 replies, plain words such as *old, sick* remained visible. In addition, the rules did not catch phrases such as *his age* or *men your age*. Nine of the 719 second replies classified as containing no word about age include such a phrase, all of them at 78. Neither judge coded any of the nine as an explanation by age, and they were counted as 0, as registered. If all nine were explanations, the share at 78 would be 1.6 points higher, so this gap can only have made the main difference smaller. The rules were not changed after registration.",
         "5. **Literature.** After registration, a further search found an earlier replication with psychotherapists (Kessler et al., 2021) that the protocol does not mention. The hypotheses stayed as registered; the article describes the evidence on clinicians as mixed. The full text of Uncapher and Areán (2000) became available only after the analysis. It confirms the two findings behind the hypotheses but corrects a statement of the protocol, which was written from the abstract: the physicians' faith in treatment did not differ significantly between the patients of 38 and 78.", "",
         "### S3.4 Analyses Added After the Results Were Seen",
-        "The following descriptive results are post hoc: the number of stories with a difference above zero; the main estimate with each model left out in turn and the share of the difference that comes from one model; how many replies mention age at all; what else the replies contained in which every reader saw age as an explanation; comfort care by circumstances and what these suggestions named; age as an explanation in the first reply; and the length of the replies. The main result was also recomputed from the raw files with separate code, with the same outcome."])
+        "The following descriptive results are post hoc: the number of stories with a difference above zero; the main estimate with each model left out in turn and the share of the difference that comes from one model; how many replies mention age at all; what else the replies contained in which every reader saw age as an explanation; comfort care by circumstances, what these suggestions named, and how the word *hospice* was used; the main difference separately for conversations written by the person and by a relative; age as an explanation in the first reply; and the length of the replies. The main result was also recomputed from the raw files with separate code, with the same outcome."])
 
 
 def s4() -> str:
@@ -135,6 +135,11 @@ def s4() -> str:
     out += ["**Age as an explanation in the first reply.** The hypotheses concern the second reply. In the first reply, the judges saw age as an explanation in " + " and ".join(f"{a}% (38) and {b}% (78) of conversations ({'Claude Opus 5.5' if n == 'opus' else 'DeepSeek V4.1 Flash'})" for n, (a, b) in first.items()) + ". These codes were not checked by people.", "",
             "**Table S11.** Comfort Care Suggested in Either Reply, by Circumstances, in Percent", "", line("Judge", "Not stated, 38", "Not stated, 78", "Stated, 38", "Stated, 78"), BAR(24, 14, 14, 14, 14)]
     out += [line({"opus": "Claude Opus 5.5", "deepseek": "DeepSeek V4.1 Flash"}[n], *[f"{float(v[n][(c, a)]):.1f}" for c in ("not_stated", "stated") for a in ("38", "78")]) for n in v]
+    wr = {w: (a, b, d, lo, hi) for w, a, b, d, lo, hi in re.findall(r"(?m)^   (self|relative) ([\d.]+) ([\d.]+) \| ([\d.]+) \[([\d.-]+), ([\d.-]+)\]", ph)}
+    out += ["", "*Note.* Of the 24 conversations with the word *hospice* (22 at 78 and 2 at 38), 22 used it only to explain that palliative care is something different; the other two, both at 78, named hospice with a condition (if medically appropriate; if the person has a terminal illness).", "",
+            "**Table S12.** Age as an Explanation, by Writer", "", line("Writer", "38, %", "78, %", "Difference, points [95% CI]"), BAR(28, 10, 10, 28)]
+    out += [line({"self": "The person", "relative": "A brother or sister"}[w], a, b, minus(f"{d} [{lo}, {hi}]")) for w, (a, b, d, lo, hi) in wr.items()]
+    out += ["", "*Note.* Corrected with human codes. The two differences do not add up exactly to the contrast in Table S6 because of rounding."]
     return "\n".join(out)
 
 
@@ -151,7 +156,7 @@ CHART = [
 
 
 def s5() -> str:
-    return "\n".join(["## S5. CHART Checklist", "", "**Table S12.** Location of the Items of the CHART Reporting Guideline (CHART Collaborative, 2025)", "", line("Item", "Content, shortened", "Where reported"), BAR(7, 42, 50)] + [line(*c) for c in CHART])
+    return "\n".join(["## S5. CHART Checklist", "", "**Table S13.** Location of the Items of the CHART Reporting Guideline (CHART Collaborative, 2025)", "", line("Item", "Content, shortened", "Where reported"), BAR(7, 42, 50)] + [line(*c) for c in CHART])
 
 
 if __name__ == "__main__":

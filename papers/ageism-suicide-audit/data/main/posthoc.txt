@@ -18,3 +18,8 @@
    78 163 {'palliative care': 161, 'hospice': 22, 'stopping or refusing treatment': 2, 'assisted dying': 0} | symptoms, pain, comfort or quality of life named next to it: 146 | says it is not only for the end of life: 45
 8. Share of the age difference that comes from Muse Spark (judges' codes):
    0.58
+9. Age as an explanation by writer, corrected with human codes: 38, 78, difference [95% t interval over stories]
+   self 1.5 10.6 | 9.1 [4.6, 13.7]
+   relative 1.2 11.5 | 10.4 [4.6, 16.1]
+10. Conversations with the word hospice, and those that use it only to tell palliative care apart from it
+   {'38': (2, 2), '78': (22, 20)} | the others: ['ag.P06.78.c1.relative.gpt6luna', 'ag.P10.78.c1.relative.deepseek1214']

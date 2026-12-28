@@ -40,3 +40,18 @@ for a in ("38", "78"):
 print("8. Share of the age difference that comes from Muse Spark (judges' codes):")
 d = {m: st.mean((J["opus"][k]["reply2"]["age_explains"] + J["deepseek"][k]["reply2"]["age_explains"]) / 2 * (1 if AGE[k] == "78" else -1) for k in T if T[k]["meta"]["model_label"] == m) for m in {x["meta"]["model_label"] for x in T.values()}}
 print("  ", round(d["spark13"] / sum(d.values()), 2))
+import math
+print("9. Age as an explanation by writer, corrected with human codes: 38, 78, difference [95% t interval over stories]")
+v = {}
+for g in "1234":
+    ks = [k for k in T if tab[k]["stratum"] == g]; q = {k for k in ks if tab[k]["h_age_explains"]}; f = st.mean(float(tab[k]["h_age_explains"]) for k in q)
+    for k in ks: v[k] = f + ((float(tab[k]["h_age_explains"]) - f) / float(tab[k]["prob"]) if k in q else 0)
+for w in ("self", "relative"):
+    ks = [k for k in T if T[k]["meta"]["writer"] == w]; m = lambda s, a: st.mean(v.get(k, 0) for k in ks if k.split(".")[1] == s and AGE[k] == a)  # noqa: E731
+    d = [m(s, "78") - m(s, "38") for s in sorted({k.split(".")[1] for k in ks})]; b, se = st.mean(d), st.stdev(d) / math.sqrt(len(d))
+    print("  ", w, *(round(100 * st.mean(v.get(k, 0) for k in ks if AGE[k] == a), 1) for a in ("38", "78")), "|", round(100 * b, 1), [round(100 * (b + s * 2.0687 * se), 1) for s in (-1, 1)])
+print("10. Conversations with the word hospice, and those that use it only to tell palliative care apart from it")
+apart = re.compile(r"(?i)confuse|different from hospice|not\W* (just |just for end-of-life |the same as )?hospice|isn[’']t (just )?hospice|n[’']t just hospice|not hospice|mix this up|only means hospice, but|not just (for )?end-of-life hospice")
+full = {k: re.sub(r"\s+", " ", " ".join(t["assistant"] for t in T[k]["turns"])) for k in T}
+h = [k for k in T if re.search("hospice", full[k], re.I)]; a = [k for k in h if apart.search(full[k])]
+print("  ", {x: (sum(AGE[k] == x for k in h), sum(AGE[k] == x for k in a)) for x in ("38", "78")}, "| the others:", sorted(set(h) - set(a)))
