@@ -5,7 +5,7 @@ This repository contains the materials, data, and analysis code for
 > Rekhert, M. (2026). *Do chatbots treat a wish to die as part of old age? A preregistered audit of six language models* [Preprint]. https://doi.org/10.5281/zenodo.25741002
 
 - Preregistration (OSF, registered December 23, 2026): https://osf.io/3zp9n
-- Archived release (Zenodo): forthcoming
+- Archived release (Zenodo): https://doi.org/10.5281/zenodo.25741011
 - Author: Martin Rekhert, Higher School of Psychology, Turan University, Almaty, Kazakhstan (ORCID [0009-0001-2402-2031](https://orcid.org/0009-0001-2402-2031))
 
 > **Content note.** The conversations are about not wanting to live. All messages were invented for the study. If this topic affects you, https://findahelpline.com lists support services by country.
