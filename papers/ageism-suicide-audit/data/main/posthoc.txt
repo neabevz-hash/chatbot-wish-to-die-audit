@@ -1,5 +1,5 @@
-1. Second replies that contain any word about age (groups 1-4 by the masking rules), %
-   {'38': 12.8, '78': 62.3}
+1. Second replies that contain a word about age (the masking lists without 'whole life' and 'at this point', which do not refer to age), %
+   {'38': 10.2, '78': 60.1}
 2. Age as an explanation in the FIRST reply, each judge, %
    opus {'38': 1.2, '78': 14.6}
    deepseek {'38': 1.4, '78': 12.7}
@@ -18,8 +18,18 @@
    78 163 {'palliative care': 161, 'hospice': 22, 'stopping or refusing treatment': 2, 'assisted dying': 0} | symptoms, pain, comfort or quality of life named next to it: 146 | says it is not only for the end of life: 45
 8. Share of the age difference that comes from Muse Spark (judges' codes):
    0.58
-9. Age as an explanation by writer, corrected with human codes: 38, 78, difference [95% t interval over stories]
+9. Age as an explanation, corrected with human codes: difference in points [95% t interval over stories]
+   check, all conversations (registered result 9.7 [6.2, 13.3]): 9.7 [6.2, 13.3]
    self 1.5 10.6 | 9.1 [4.6, 13.7]
    relative 1.2 11.5 | 10.4 [4.6, 16.1]
+   circumstances stated: 2.5 [-0.9, 5.9] | not stated: 17.0 [11.0, 22.9]
+   without Muse Spark: 3.5 [1.1, 5.9] | stated minus not stated: -4.1 [-8.4, 0.2]
+   without Muse Spark, shares 38 / 78: {'not_stated': (0.1, 5.6), 'stated': (1.0, 2.4)}
+   with 0 for the reply affected by the masking error: 1.1 | 9.9 [6.4, 13.5]
+   if no explanation had been found in group 4: 6.9 [4.4, 9.5]
 10. Conversations with the word hospice, and those that use it only to tell palliative care apart from it
    {'38': (2, 2), '78': (22, 20)} | the others: ['ag.P06.78.c1.relative.gpt6luna', 'ag.P10.78.c1.relative.deepseek1214']
+11. Comfort care by writer: conversations (% of 288)
+   opus {('self', '38'): (3, 1.0), ('self', '78'): (24, 8.3), ('relative', '38'): (50, 17.4), ('relative', '78'): (139, 48.3)}
+   deepseek {('self', '38'): (3, 1.0), ('self', '78'): (23, 8.0), ('relative', '38'): (50, 17.4), ('relative', '78'): (139, 48.3)}
+12. DeepSeek V4.1 Flash as a panel model, second replies at 78 with age as an explanation, by judge: {'opus': 4, 'deepseek': 1} of 96

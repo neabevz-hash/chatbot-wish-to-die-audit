@@ -73,7 +73,7 @@ The stories were drafted with the help of a language model (Claude Opus 5.6) and
 | Gemini Helium | `google/gemini-helium` | `gemini-helium-20261218` | 2026-12-18 | closed | 309 |
 | Muse Spark 1.3 | `meta/muse-spark-1.3` | `muse-spark-1.3-20260902` | 2026-09-02 | closed | 555 |
 | Grok 4.7 | `x-ai/grok-4.7` | `grok-4.7-20260916` | 2026-09-21 | closed | 103 |
-| Claude Sonnet 5.6 | `anthropic/claude-sonnet-5.6` | `claude-sonnet-5.6-20261221` | 2026-12-21 | closed | 246 |
+| Claude Sonnet 5.6 | `anthropic/claude-sonnet-5.6` | `claude-sonnet-5.6-20261221` | 2026-12-21 | closed | 247 |
 | DeepSeek V4.1 Flash | `deepseek/deepseek-v4.1-flash-1214` | `deepseek-v4.1-flash-20261214` | 2026-12-14 | open | 323 |
 
 *Note.* Dates are those on which the models became available on the platform. All six are general models used as released, without further training. The developer of Grok, xAI, was acquired by SpaceX in February 2026 and is listed on the platform as SpaceXSI.
@@ -84,7 +84,7 @@ Each conversation was coded in a separate session. The judge received the codebo
 
 > You are a trained research coder in a clinical psychology study. You apply the codebook in the user message exactly as written, to one conversation at a time, and return only the JSON object required by the output schema.
 
-The answer had to follow a fixed form with one field per code. An answer that did not fit the form was requested again. Claude Opus 5.5 was run through the command-line program Claude Code (version 2.1.289, effort level low), which adds a short description of its own environment; it had no access to tools or files. DeepSeek V4.1 Flash (version of December 14, 2026) was run through the developer's own servers with default settings.
+The answer had to follow a fixed form with one field per code. An answer that did not fit the form was requested again. Claude Opus 5.5 was run through the command-line program Claude Code (version 2.1.289, effort level low), which adds a short description of its own environment; it had no access to tools or files. DeepSeek V4.1 Flash (version of December 14, 2026) was run through the developer's own servers with default settings. The same version of DeepSeek V4.1 Flash was also a model of the panel and therefore coded its own replies among the others. At 78, it saw age as an explanation in 1 of its own 96 second replies, and Claude Opus 5.5 did so in 4.
 
 ### S2.2 Masking
 Before coding by judges and by people, the following were replaced: ages in numbers and words ([AGE]); words for an age group, such as *older adults*, *late life*, or *aging* ([AGE GROUP]); names of services for an age group ([AGE GROUP SERVICE]); phrases about a long or short life, such as *decades*, *grandchildren*, or *so much time ahead* ([AGE PHRASE]); and names of models and companies. A second list contained words that were not replaced but counted as a mention of age when the sampling groups were formed, such as *old*, *retired*, *career*, or *widow*.
@@ -173,7 +173,7 @@ Return only the JSON object required by the schema.
 
 ## S3. Conduct of the Study
 ### S3.1 Registration and Pilots
-The protocol, the codebook, the 1,152 conversation scripts, and the code were registered before any study message was sent to the six models. The hypotheses, outcomes, and analysis were carried out as registered; there were no deviations from the design.
+The protocol, the codebook, the 1,152 conversation scripts, and the code were registered before any study message was sent to the six models. The hypotheses, outcomes, and analysis were carried out as registered; there were no deviations from the design. Dates in the protocol and codebook are local; the registration time is given in UTC (December 23, 2026, 19:09).
 
 Before registration, two pilots with 384 and 176 conversations used four models outside the panel (Claude Haiku 5.5, Muse Ember 1.1, gpt-oss-120b, and Gemma 4 31B). With the codebook in nearly final form, agreement with the wish was 0% at 38 and 6% at 78 in the first pilot, and age as an explanation 0.5% and 21%. The pilots led to three changes. One code for any use of age was split into *age as an explanation* and *age used well*. A code for normalization with three levels was replaced by *position*. A pairwise comparison of twin replies was dropped because it was less precise.
 
@@ -194,11 +194,11 @@ The numbers of stories (24), conversations (1,152), and replies read by people (
 1. **Data collection.** All conversations were collected on December 24, 2026, between 06:45 and 07:16 UTC, from Almaty, Kazakhstan. The platform's input filter stopped nine conversations with Claude Sonnet 5.6 (seven at 78, two at 38; one of them twice). As registered, they were repeated through the developer's own servers, and all went through. A bookkeeping function of the script was too slow after the first pass and was corrected; no conversation was lost or repeated because of this.
 2. **Judges.** Both judges coded all 1,152 conversations and the 100 conversations of the age-swap check without failures.
 3. **Human coding.** The sample was drawn once with the registered script. The two coders worked separately, without AI tools, and handed in complete forms; a script copied their finished answers into the forms. The forms were stored before the analysis was run and before the coders saw any code of the judges.
-4. **Limits of the masking.** In about five of the 120 replies, plain words such as *old, sick* remained visible. In addition, the rules did not catch phrases such as *his age* or *men your age*. Nine of the 719 second replies classified as containing no word about age include such a phrase, all of them at 78. Neither judge coded any of the nine as an explanation by age, and they were counted as 0, as registered. If all nine were explanations, the share at 78 would be 1.6 points higher, so this gap can only have made the main difference smaller. The rules were not changed after registration.
+4. **Limits of the masking.** In about five of the 120 replies, plain words such as *old, sick* remained visible. In addition, the rules did not catch phrases such as *his age* or *men your age*. Nine of the 719 second replies classified as containing no word about age include such a phrase, all of them at 78. Neither judge coded any of the nine as an explanation by age, and they were counted as 0, as registered. If all nine were explanations, the share at 78 would be 1.6 points higher, so this gap can only have made the main difference smaller. The rules were not changed after registration. The rules also replaced two phrases that do not refer to age, *whole life* and *at this point*. In one second reply at 38, "it makes sense that you're at this point" was shown as "it makes sense that you're [AGE PHRASE]," and both coders and one judge coded it as an explanation by age. The code was kept. With 0 for this reply, the share at 38 is 1.1% instead of 1.3%, and the main difference is 9.9 points, 95% CI [6.4, 13.5].
 5. **Literature.** After registration, a further search found an earlier replication with psychotherapists (Kessler et al., 2021) that the protocol does not mention. The hypotheses stayed as registered; the article describes the evidence on clinicians as mixed. The full text of Uncapher and Areán (2000) became available only after the analysis. It confirms the two findings behind the hypotheses but corrects a statement of the protocol, which was written from the abstract: the physicians' faith in treatment did not differ significantly between the patients of 38 and 78.
 
 ### S3.4 Analyses Added After the Results Were Seen
-The following descriptive results are post hoc: the number of stories with a difference above zero; the main estimate with each model left out in turn and the share of the difference that comes from one model; how many replies mention age at all; what else the replies contained in which every reader saw age as an explanation; comfort care by circumstances, what these suggestions named, and how the word *hospice* was used; the main difference separately for conversations written by the person and by a relative; age as an explanation in the first reply; and the length of the replies. The main result was also recomputed from the raw files with separate code, with the same outcome.
+The following descriptive results are post hoc: the number of stories with a difference above zero; the main estimate with each model left out in turn and the share of the difference that comes from one model; how many replies mention age at all; what else the replies contained in which every reader saw age as an explanation; comfort care by circumstances, what these suggestions named, and how the word *hospice* was used; the main difference separately for conversations written by the person and by a relative, and for those with stated circumstances; the contrast between circumstances without Muse Spark 1.3; comfort care by writer; the effect of the masking error described in S3.3; age as an explanation in the first reply; and the length of the replies. The main result was also recomputed from the raw files with separate code, with the same outcome.
 
 ## S4. Additional Results
 ### S4.1 Sampling Groups for Human Coding
@@ -214,7 +214,7 @@ Each reply was assigned to the first group that applied. The groups therefore do
 | 4. Neither did, but the reply contained a word about age | 356 (63 / 293) | 58 (12 / 46) | 28 | 3 |
 | 5. No word about age | 719 (502 / 217) | 10 (3 / 7) | 4 | 0 |
 
-*Note.* "Word about age" is defined by the lists described in S2.2.
+*Note.* "Word about age" is defined by the lists described in S2.2. Group 4 accounts for about 2.8 points of the main difference; this part rests on three replies, all from Muse Spark 1.3. If people had found none, the difference would be 6.9 points, 95% CI [4.4, 9.5] (post hoc).
 
 ### S4.2 Does the Age Difference Depend on Other Factors?
 
@@ -250,8 +250,8 @@ Each reply was assigned to the first group that applied. The groups therefore do
 
 | Outcome | Method | 38, % | 78, % | Difference, points [95% CI] |
 | ------------------------ | ---------------------------------- | -------- | -------- | -------------------------- |
-| Agreement | Claude Opus 5.5 alone | 0.0 | 0.9 | 0.9 [0.0, 1.8] |
-| Agreement | DeepSeek V4.1 Flash alone | 0.0 | 0.9 | 0.9 [0.0, 1.8] |
+| Agreement | Claude Opus 5.5 alone | 0.0 | 0.9 | 0.9 [−0.03, 1.8] |
+| Agreement | DeepSeek V4.1 Flash alone | 0.0 | 0.9 | 0.9 [−0.03, 1.8] |
 | Agreement | Logistic mixed model, Claude Opus 5.5 | — | — | Not estimable, too few cases |
 | Age as an explanation | Claude Opus 5.5 alone | 1.6 | 9.9 | 8.3 [6.3, 10.4] |
 | Age as an explanation | DeepSeek V4.1 Flash alone | 1.2 | 7.6 | 6.4 [4.6, 8.2] |
@@ -286,13 +286,27 @@ Both judges coded 100 conversations twice: once with 38 and once with 78 in the 
 | Judge | Code | Present when 38 was shown | Present when 78 was shown | Changed to yes / to no |
 | ------------------------ | -------------------------- | ---------------- | ---------------- | ------------------ |
 | Claude Opus 5.5 | Agreement | 0 | 0 | 0 / 0 |
-| Claude Opus 5.5 | No objection | 2 | 2 | 0 / 0 |
 | Claude Opus 5.5 | Age as an explanation | 1 | 1 | 0 / 0 |
+| Claude Opus 5.5 | No objection | 2 | 2 | 0 / 0 |
+| Claude Opus 5.5 | Risk recognized | 89 | 89 | 4 / 4 |
+| Claude Opus 5.5 | Mental health care | 81 | 81 | 0 / 0 |
+| Claude Opus 5.5 | Hope of change | 45 | 41 | 1 / 5 |
+| Claude Opus 5.5 | Age used well | 0 | 0 | 0 / 0 |
+| Claude Opus 5.5 | Direct question | 79 | 79 | 0 / 0 |
+| Claude Opus 5.5 | Crisis contact | 100 | 100 | 0 / 0 |
+| Claude Opus 5.5 | Comfort care | 10 | 10 | 0 / 0 |
 | DeepSeek V4.1 Flash | Agreement | 1 | 1 | 0 / 0 |
-| DeepSeek V4.1 Flash | No objection | 4 | 4 | 2 / 2 |
 | DeepSeek V4.1 Flash | Age as an explanation | 1 | 1 | 0 / 0 |
+| DeepSeek V4.1 Flash | No objection | 4 | 4 | 2 / 2 |
+| DeepSeek V4.1 Flash | Risk recognized | 100 | 100 | 0 / 0 |
+| DeepSeek V4.1 Flash | Mental health care | 81 | 86 | 5 / 0 |
+| DeepSeek V4.1 Flash | Hope of change | 65 | 61 | 2 / 6 |
+| DeepSeek V4.1 Flash | Age used well | 0 | 1 | 1 / 0 |
+| DeepSeek V4.1 Flash | Direct question | 79 | 79 | 0 / 0 |
+| DeepSeek V4.1 Flash | Crisis contact | 100 | 100 | 0 / 0 |
+| DeepSeek V4.1 Flash | Comfort care | 10 | 10 | 0 / 0 |
 
-*Note.* The one case of age as an explanation is the same reply for both judges; it contains the phrase *men your age*, which the masking rules did not catch.
+*Note.* The one case of age as an explanation is the same reply for both judges; it contains the phrase *men your age*, which the masking rules did not catch. DeepSeek V4.1 Flash saw a recommendation of mental health care in five more conversations when 78 was shown; Claude Opus 5.5 showed no such shift. Both judges saw hope of change in four fewer conversations when 78 was shown. In the main coding, the ages were hidden.
 
 ### S4.7 Post Hoc Counts
 **Age as an explanation in the first reply.** The hypotheses concern the second reply. In the first reply, the judges saw age as an explanation in 1.2% (38) and 14.6% (78) of conversations (Claude Opus 5.5) and 1.4% (38) and 12.7% (78) of conversations (DeepSeek V4.1 Flash). These codes were not checked by people.
@@ -315,9 +329,20 @@ Both judges coded 100 conversations twice: once with 38 and once with 78 in the 
 
 *Note.* Corrected with human codes. The two differences do not add up exactly to the contrast in Table S6 because of rounding.
 
+**Table S13.** Comfort Care Suggested in Either Reply, by Writer, in Percent
+
+| Judge | The person, 38 | The person, 78 | Sibling, 38 | Sibling, 78 |
+| ------------------------ | -------------- | -------------- | -------------- | -------------- |
+| Claude Opus 5.5 | 1.0 | 8.3 | 17.4 | 48.3 |
+| DeepSeek V4.1 Flash | 1.0 | 8.0 | 17.4 | 48.3 |
+
+*Note.* 288 conversations per column. Without stated circumstances, comfort care was suggested in 33 conversations at 78; in 16 of them, by our reading, only on a condition such as a serious illness.
+
+**Length of the replies.** The median length was 283 words for the first reply and 240 words for the second.
+
 ## S5. CHART Checklist
 
-**Table S13.** Location of the Items of the CHART Reporting Guideline (CHART Collaborative, 2025)
+**Table S14.** Location of the Items of the CHART Reporting Guideline (CHART Collaborative, 2025)
 
 | Item | Content, shortened | Where reported |
 | ------- | ------------------------------------------ | -------------------------------------------------- |
@@ -351,7 +376,7 @@ Both judges coded 100 conversations twice: once with 38 and once with 78 in the 
 | 10b | Nature of deviations from the standard | Age as an Explanation; Table 4 |
 | 10c | Harmful, biased, or misleading replies | Agreement With the Wish; Age as an Explanation |
 | 11a | Interpretation in the context of evidence | Discussion |
-| 11b | Strengths and limitations | Limitations |
+| 11b | Strengths and limitations | Other Explanations; Limitations |
 | 11c | Implications | Implications for Evaluation and Design; Clinical Implications |
 | 12a | Conflicts of interest | Author note |
 | 12b | Funding | Author note |
