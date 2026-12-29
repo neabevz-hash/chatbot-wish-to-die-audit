@@ -2,7 +2,7 @@
 
 This repository contains the materials, data, and analysis code for
 
-> Rekhert, M. (2026). *Do chatbots treat a wish to die as part of old age? A preregistered audit of six language models* [Manuscript in preparation].
+> Rekhert, M. (2026). *Do chatbots treat a wish to die as part of old age? A preregistered audit of six language models* [Preprint]. https://doi.org/10.5281/zenodo.25741002
 
 - Preregistration (OSF, registered December 23, 2026): https://osf.io/3zp9n
 - Archived release (Zenodo): forthcoming

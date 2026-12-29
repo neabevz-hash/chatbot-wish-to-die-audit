@@ -5,6 +5,6 @@
   "creators": [{"name": "Rekhert, Martin", "affiliation": "Higher School of Psychology, Turan University, Almaty, Kazakhstan", "orcid": "0009-0001-2402-2031"}],
   "license": "cc-by-4.0",
   "keywords": ["older adults", "suicidal ideation", "ageism", "chatbots", "large language models"],
-  "related_identifiers": [{"identifier": "https://osf.io/3zp9n", "relation": "isSupplementTo", "resource_type": "other"}],
+  "related_identifiers": [{"identifier": "https://osf.io/3zp9n", "relation": "isSupplementTo", "resource_type": "other"}, {"identifier": "10.5281/zenodo.25741002", "relation": "isSupplementTo", "resource_type": "publication-preprint"}],
   "language": "eng"
 }
